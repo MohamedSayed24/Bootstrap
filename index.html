@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark " >
+  <div class="container-fluid">
+    <div class="image">
+        <img src="bootstrap/images/download.png" width="45" height="35" alt="" class="rounded-circle me-2">
+    </div>
+    <a class="navbar-brand text-light" href="#">Coffee Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid bg-primary text-light p-5">
+    <h1 class="text-center  " id="home">Welcome to our Coffee Shop</h1>
+        <p class="text-center">Freshly brewed coffee every day</p>
+        <button class="btn btn-warning d-block mx-auto">Order Now</button>
+</div>
+<div class="container-fluid bg-body-tertiary text-dark p-5">
+    <h2 class="text-center fw-medium" id="about">About Our Coffee</h2>
+        <p class="text-center fs-6">We serve the finest coffee beans from around the world. Our expert <br> baristas
+            craft
+            each cup with love and
+            precision.</p>
+</div>
+<div class="container p-5">
+    <h2 class="text-center">Our Menu</h2>
+   
+<div class="row my-5 g-4 mx-5">
+    <div class="col-4">
+            <div class="item  border rounded-1 text-center p-1  ">
+                <h5 class="text-primary fw-medium">Espresso</h5>
+                <p>Rich and bold expresso shot</p>
+                <button class="btn btn-success w-25 d-block mx-auto fw-bold mb-2 " >$3.50</button>
+            </div>
+    </div>
+     <div class="col-4">
+                   <div class="item  border rounded-1 text-center p-1">
+                        <h5 class="text-primary">Cappucino</h5>
+                        <p>Espresso with steamed milk foam</p>
+                        <button class="btn btn-success w-25 d-block mx-auto fw-bold mb-2">$4.25</button>
+                    </div>
+            </div>
+
+     <div class="col-4">
+                    <div class="item  border rounded-1 text-center p-1">
+                        <h5 class="text-primary">Latte</h5>
+                        <p>Smooth espresso with steamed milk</p>
+                        <button class="btn btn-success w-25 d-block mx-auto fw-bold mb-2">$4.75</button>
+                    </div>
+    </div>
+    </div> 
+
+</div>
+
+        <div class="footer bg-dark text-light w-100 p-5">
+            <h2 class="text-center fw-medium" id="contact">Visit Us Today</h2>
+            
+            <p class="text-center "><i><img src="bootstrap/images/placeholder.png " class="mx-1"  width="20" alt=""></i>  123 Coffee Street, Bean City</p>
+            <p class="text-center "><img src="bootstrap/images/call.png "width="20" class="mx-1" alt=""></i> (555) 123-COFFEE </p>
+            <p class="text-center "><i> <img src="bootstrap/images/alarm.png " class="mx-1" width="20" alt=""></i> Open 7AM - 8PM Daily</p>
+            <button type="button" class="btn btn-outline-warning d-block mx-auto bg">Get Directions</button>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js "></script>
+</body>
+
+</html>
